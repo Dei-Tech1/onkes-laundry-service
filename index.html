@@ -9,19 +9,69 @@
     * { margin:0; padding:0; box-sizing:border-box; font-family:'Poppins',sans-serif; }
     :root { --pink:#e91e7b; --navy:#0a2342; --bg:#f7f9ff; }
     body { background:var(--bg); color:var(--navy); line-height:1.6; }
+    
     nav {
-      display:flex; justify-content:space-between; align-items:center;
-      padding:12px 4%; background:#fff; position:sticky; top:0; z-index:99;
-      box-shadow:0 2px 10px rgba(0,0,0,.06);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 6%;
+      background: #fff;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 4px 24px rgba(10,35,66,.06);
     }
-    nav img { height:42px; }
-    .links { display:flex; gap:20px; font-size:13px; }
-    .links a { text-decoration:none; color:#333; font-weight:500; }
-    .links a.active { color:var(--pink); border-bottom:2px solid var(--pink); }
+
+    nav img {
+      height: 58px;
+      width: auto;
+      object-fit: contain;
+    }
+
+    .links {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+    }
+
+    .links a {
+      text-decoration: none;
+      color: var(--navy);
+      font-size: 14px;
+      font-weight: 600;
+      transition: color .3s ease;
+    }
+
+    .links a:hover,
+    .links a.active {
+      color: var(--pink);
+    }
+
     .btn {
-      background:var(--pink); color:#fff; padding:11px 20px;
-      border-radius:999px; text-decoration:none; font-weight:700; font-size:13px;
-      display:inline-block;
+      display: inline-block;
+      background: var(--pink);
+      color: #fff;
+      padding: 12px 24px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 13px;
+      transition: .3s ease;
+    }
+
+    .btn:hover {
+      background: var(--navy);
+    }
+
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: none;
+      color: var(--navy);
+      font-size: 28px;
+      cursor: pointer;
+    }
+
     }
     .btn-outline {
       border:1.5px solid var(--navy); padding:11px 20px; border-radius:999px;
