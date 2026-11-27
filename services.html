@@ -52,15 +52,32 @@ body {
 </head>
 <body>
 
+  
   <nav>
-    <img src="logo.png" alt="Onke's Laundry">
-    <div class="links">
+    <a href="index.html">
+      <img src="logo-premium.png"
+        alt="Onke's Laundry Service">
+    </a>
+
+    <div class="links" id="navLinks">
       <a href="index.html">Home</a>
-      <a class="active" href="services.html">Services & Pricing</a>
+      <a class="active" href="services.html">
+        Services & Pricing
+      </a>
       <a href="contact.html">Contact</a>
     </div>
-    <a class="btn" href="https://wa.me/27827775576">💬 WhatsApp</a>
+
+    <a class="btn" href="contact.html">Book Now</a>
+
+    <button class="menu-toggle"
+      aria-label="Toggle navigation"
+      aria-controls="navLinks"
+      aria-expanded="false"
+      onclick="this.setAttribute('aria-expanded', document.getElementById('navLinks').classList.toggle('open'))">
+      ☰
+    </button>
   </nav>
+
 
   <div class="header">
     <small style="letter-spacing:3px; font-weight:700; color:var(--pink);">WHAT WE DO</small>
