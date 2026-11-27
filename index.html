@@ -93,10 +93,56 @@
       background:var(--navy); color:#fff; padding:24px 4%;
       display:flex; justify-content:space-between; flex-wrap:wrap; font-size:12px; gap:12px;
     }
-    @media(max-width:800px){
-      .links { display:none; }
-      .hero-left h1 { font-size:34px; }
+    
+    @media (max-width: 800px) {
+      nav {
+        padding: 12px 4%;
+        gap: 12px;
+      }
+
+      nav img {
+        height: 48px;
+      }
+
+      nav .btn {
+        margin-left: auto;
+        padding: 10px 16px;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+
+      .links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: #fff;
+        padding: 24px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+        box-shadow: 0 12px 24px rgba(10,35,66,.1);
+      }
+
+      .links.open {
+        display: flex;
+      }
+
+      .hero-left h1 {
+        font-size: 34px;
+      }
+
+      .hero-left,
+      .hero-right,
+      .two-col > div {
+        min-width: 0;
+        flex-basis: 100%;
+      }
     }
+
     
     /* For HOME page - add to <style> */
 body {
