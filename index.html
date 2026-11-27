@@ -201,6 +201,112 @@ body {
   background-color: rgba(255,255,255,0.85);
   background-blend-mode: lighten;
 }
+    
+    .services-section {
+      padding: 90px 6%;
+      text-align: center;
+      background: #fff;
+    }
+
+    .section-label {
+      color: var(--pink);
+      letter-spacing: 3px;
+      font-weight: 700;
+      font-size: 11px;
+    }
+
+    .services-section h2 {
+      font-size: clamp(32px, 4vw, 52px);
+      line-height: 1.15;
+      font-weight: 800;
+      margin: 16px 0;
+    }
+
+    .services-section h2 span {
+      color: var(--pink);
+    }
+
+    .services-intro {
+      color: #666;
+      font-size: 14px;
+      max-width: 600px;
+      margin: 0 auto 40px;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      max-width: 1200px;
+      margin: 0 auto 40px;
+    }
+
+    .service-card {
+      background: var(--bg);
+      border: 1px solid #eee;
+      border-radius: 22px;
+      padding: 32px 24px;
+      text-align: left;
+      transition: transform .3s ease,
+                  box-shadow .3s ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-7px);
+      box-shadow: 0 15px 35px rgba(10,35,66,.1);
+      border-color: var(--pink);
+    }
+
+    .service-icon {
+      font-size: 36px;
+      margin-bottom: 18px;
+    }
+
+    .service-card h3 {
+      font-size: 18px;
+      margin-bottom: 10px;
+    }
+
+    .service-card p {
+      color: #666;
+      font-size: 13px;
+      line-height: 1.7;
+      margin-bottom: 20px;
+    }
+
+    .service-card strong {
+      color: var(--pink);
+      font-size: 26px;
+      font-weight: 800;
+    }
+
+    .service-card strong small {
+      font-size: 12px;
+      color: #666;
+      font-weight: 400;
+    }
+
+    @media (max-width: 800px) {
+      .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 14px;
+      }
+
+      .service-card {
+        padding: 24px 16px;
+      }
+
+      .services-section {
+        padding: 60px 5%;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .services-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
   </style>
 </head>
 <body>
@@ -432,8 +538,7 @@ body {
     </div>
 
   </section>
-
-  
+ 
   <!-- PREMIUM SERVICES -->
   <section class="services-section">
 
