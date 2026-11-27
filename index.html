@@ -307,6 +307,96 @@ body {
       }
     }
 
+    .premium-footer {
+      display: block;
+      background: var(--navy);
+      color: #fff;
+      padding: 65px 6% 25px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr 1fr;
+      gap: 35px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .footer-grid h3 {
+      font-size: 16px;
+      margin-bottom: 18px;
+      color: #fff;
+    }
+
+    .footer-grid p,
+    .footer-grid a {
+      font-size: 13px;
+      line-height: 1.9;
+      color: #b9c9df;
+    }
+
+    .footer-grid a {
+      display: block;
+      text-decoration: none;
+      margin-bottom: 8px;
+      transition: color .3s ease;
+    }
+
+    .footer-grid a:hover {
+      color: #ff8fbc;
+    }
+
+    .footer-grid .btn {
+      display: inline-block;
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,.15);
+      margin-top: 45px;
+      padding-top: 25px;
+      text-align: center;
+      color: #b9c9df;
+      font-size: 12px;
+    }
+
+    .developer-credit {
+      margin-top: 24px;
+    }
+
+    .developer-credit small {
+      display: block;
+      font-size: 10px;
+      letter-spacing: 1px;
+    }
+
+    .developer-credit a {
+      display: inline-block;
+      color: #fff;
+      text-decoration: none;
+      font-size: 18px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      margin: 5px 0;
+    }
+
+    .developer-credit a span {
+      color: #00d9ff;
+    }
+
+    @media (max-width: 800px) {
+      .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .footer-grid {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+    }
+
   </style>
 </head>
 <body>
@@ -608,14 +698,79 @@ body {
 
   </section>
 
-  <footer>
-    <div><b style="color:#ff8fbc;">Onke's</b> LAUNDRY ©2026 — Cape Town</div>
-    <div>
-      <a href="index.html" style="color:#ff8fbc;">Home</a> • 
-      <a href="services.html" style="color:#fff;">Services</a> • 
-      <a href="contact.html" style="color:#fff;">Contact</a>
+  
+  <!-- PREMIUM FOOTER -->
+  <footer class="premium-footer">
+
+    <div class="footer-grid">
+
+      <div>
+        <h2 style="color:#ff8fbc; font-size:30px;">
+          Onke's
+        </h2>
+
+        <small style="letter-spacing:3px;">
+          LAUNDRY SERVICE
+        </small>
+
+        <p style="margin-top:16px;">
+          Professional laundry care for your
+          home, lifestyle and business.
+        </p>
+      </div>
+
+      <div>
+        <h3>Quick Links</h3>
+
+        <a href="index.html">Home</a>
+        <a href="services.html">Services & Pricing</a>
+        <a href="contact.html">Contact & Booking</a>
+      </div>
+
+      <div>
+        <h3>Business Hours</h3>
+
+        <p>Monday – Saturday</p>
+        <p>08:00 – 18:00</p>
+      </div>
+
+      <div>
+        <h3>Our Location</h3>
+
+        <p>Cape Town, South Africa</p>
+
+        <a class="btn" href="contact.html"
+          style="margin-top:16px; color:#fff;">
+          Book Your Laundry
+        </a>
+      </div>
+
     </div>
-    <div>Mon-Sat 8AM-6PM • WhatsApp Booking</div>
+
+    <div class="footer-bottom">
+
+      <p>
+        © 2026 Onke's Laundry Service.
+        All rights reserved.
+      </p>
+
+      <div class="developer-credit">
+
+        <small>Designed & Developed by</small>
+
+        <a href="https://godzya-group.com"
+          target="_blank" rel="noopener noreferrer">
+          GODZYA <span>GROUP</span>
+        </a>
+
+        <small style="color:#00d9ff;">
+          We Build. You Grow.
+        </small>
+
+      </div>
+
+    </div>
+
   </footer>
 
 </body>
