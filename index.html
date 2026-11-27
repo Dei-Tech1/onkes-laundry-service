@@ -77,61 +77,105 @@
       text-decoration:none; color:var(--navy); font-weight:600; font-size:13px;
     }
     
+    
     .hero {
       display: flex;
-      flex-wrap: wrap;
       align-items: center;
-      justify-content: space-between;
-      gap: 40px;
-      min-height: 85vh;
-      padding: 70px 6%;
-      background: linear-gradient(
-        120deg, #ffffff 35%, #fff0f6 100%
-      );
+      justify-content: flex-start;
+      min-height: 90vh;
+      padding: 90px 5%;
+      color: #fff;
+
+      background:
+        linear-gradient(
+          90deg,
+          rgba(5,20,38,.90) 0%,
+          rgba(5,20,38,.75) 30%,
+          rgba(5,20,38,.30) 60%,
+          rgba(5,20,38,.05) 100%
+        ),
+        url('hero.png');
+
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
     }
 
     .hero-left {
-      flex: 1;
+      width: 100%;
+      max-width: 850px;
       min-width: 0;
     }
 
     .hero-left h1 {
-      font-size: clamp(38px, 5vw, 76px);
+      font-size: clamp(40px, 5vw, 80px);
       line-height: 1.08;
       font-weight: 800;
       letter-spacing: -2px;
-      margin: 20px 0;
+      margin: 24px 0;
+      color: #fff;
     }
 
     .hero-left h1 span {
-      color: var(--pink);
+      color: #ff328f;
     }
 
-    .hero-right {
-      flex: 1;
-      min-width: 0;
-      text-align: center;
+    .hero-left p {
+      color: #fff !important;
     }
 
-    .hero-right img {
-      display: block;
-      width: 100%;
-      max-width: 520px;
-      margin: auto;
-      border-radius: 30px;
-      object-fit: cover;
-      box-shadow: 0 25px 60px rgba(10,35,66,.15);
+    .hero-left .btn {
+      padding: 16px 30px;
+      font-size: 15px;
+      color: #fff;
+    }
+
+    .hero-left .btn-outline {
+      color: #fff;
+      border: 2px solid #fff;
+      padding: 14px 28px;
+      font-size: 15px;
+      transition: .3s ease;
+    }
+
+    .hero-left .btn-outline:hover {
+      background: #fff;
+      color: var(--navy);
+    }
+
+    .hero-left > div:last-child {
+      color: #fff;
+      font-size: 13px !important;
     }
 
     @media (max-width: 800px) {
       .hero {
-        min-height: auto;
-        padding: 45px 6%;
-        gap: 35px;
+        min-height: 85vh;
+        padding: 70px 6%;
+        background:
+          linear-gradient(
+            rgba(5,20,38,.72),
+            rgba(5,20,38,.85)
+          ),
+          url('hero.png');
+
+        background-size: cover;
+        background-position: 65% center;
       }
 
-      .hero-right img {
-        border-radius: 22px;
+      .hero-left {
+        max-width: 100%;
+      }
+
+      .hero .hero-left h1 {
+        font-size: clamp(36px, 8vw, 52px);
+        letter-spacing: -1px;
+      }
+
+      .hero-left .btn,
+      .hero-left .btn-outline {
+        font-size: 13px;
+        padding: 13px 20px;
       }
     }
 
@@ -192,8 +236,7 @@
         flex-basis: 100%;
       }
     }
-
-    
+   
     /* For HOME page - add to <style> */
 body {
   background: url('bg-home.jpg') no-repeat center center fixed;
@@ -474,10 +517,6 @@ body {
         <span>✓ Affordable Pricing</span>
       </div>
 
-    </div>
-
-    <div class="hero-right">
-      <img src="hero.jpg" alt="Onke - CEO">
     </div>
   </div>
 
