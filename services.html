@@ -205,6 +205,111 @@
       display:flex; justify-content:space-between; flex-wrap:wrap; font-size:12px; gap:12px;
     }
     
+    .process {
+      padding: 90px 6%;
+      text-align: center;
+      background: var(--navy);
+      color: #fff;
+    }
+
+    .process-label {
+      color: #ff8fbc;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 3px;
+    }
+
+    .process h2 {
+      font-size: clamp(32px,4vw,48px);
+      font-weight: 800;
+      margin: 14px 0;
+    }
+
+    .process h2 span {
+      color: #ff8fbc;
+    }
+
+    .process-intro {
+      max-width: 600px;
+      margin: 0 auto 45px;
+      color: #d4dfed;
+      font-size: 15px;
+      line-height: 1.8;
+    }
+
+    .process-grid {
+      display: grid;
+      grid-template-columns: repeat(4,minmax(0,1fr));
+      gap: 24px;
+      max-width: 1300px;
+      margin: 0 auto 45px;
+    }
+
+    .process-card {
+      position: relative;
+      background: rgba(255,255,255,.06);
+      border: 1px solid rgba(255,255,255,.12);
+      border-radius: 24px;
+      padding: 40px 22px;
+      transition: .4s ease;
+    }
+
+    .process-card:hover {
+      transform: translateY(-8px);
+      border-color: #ff8fbc;
+      background: rgba(255,255,255,.1);
+    }
+
+    .step-number {
+      position: absolute;
+      top: 16px;
+      right: 20px;
+      font-size: 14px;
+      font-weight: 800;
+      color: #ff8fbc;
+    }
+
+    .process-icon {
+      font-size: 42px;
+      margin-bottom: 20px;
+    }
+
+    .process-card h3 {
+      font-size: 18px;
+      margin-bottom: 12px;
+    }
+
+    .process-card p {
+      color: #d4dfed;
+      font-size: 13px;
+      line-height: 1.8;
+    }
+
+    .process .btn {
+      padding: 16px 32px;
+    }
+
+    .process .btn:hover {
+      background: #fff;
+      color: var(--navy);
+    }
+
+    @media (max-width: 950px) {
+      .process-grid {
+        grid-template-columns: repeat(2,minmax(0,1fr));
+      }
+    }
+
+    @media (max-width: 550px) {
+      .process {
+        padding: 60px 5%;
+      }
+
+      .process-grid {
+        grid-template-columns: 1fr;
+      }
+               }
+      
   </style>
 </head>
 <body>
