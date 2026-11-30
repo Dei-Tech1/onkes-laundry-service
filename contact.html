@@ -55,14 +55,29 @@ body {
 </head>
 <body>
 
+  
   <nav>
-    <img src="logo.png" alt="Onke's Laundry">
-    <div class="links">
+    <a href="index.html">
+      <img src="logo-premium.png"
+        alt="Onke's Laundry Service">
+    </a>
+
+    <div class="links" id="navLinks">
       <a href="index.html">Home</a>
       <a href="services.html">Services & Pricing</a>
       <a class="active" href="contact.html">Contact</a>
     </div>
-    <a class="btn" href="https://wa.me/27XXXXXXXXX">💬 WhatsApp</a>
+
+    <a class="btn" href="#booking">Book Now</a>
+
+    <button class="menu-toggle"
+      type="button"
+      aria-label="Toggle navigation"
+      aria-controls="navLinks"
+      aria-expanded="false"
+      onclick="this.setAttribute('aria-expanded', document.getElementById('navLinks').classList.toggle('open'))">
+      ☰
+    </button>
   </nav>
 
   <div style="text-align:center; padding:30px 4% 10px;">
