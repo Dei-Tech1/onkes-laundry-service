@@ -277,18 +277,32 @@
   </section>
 
   <div class="wrap" id="booking">
-    <!-- LEFT - FORM -->
-    <div class="col">
-      <h3 style="margin-bottom:12px;">Send Us a Message / Query</h3>
-      <form onsubmit="event.preventDefault(); alert('Thank you! We will contact you on WhatsApp soon.');">
-        <label style="font-size:12px; font-weight:600;">Full Name</label>
-        <input class="input" type="text" placeholder="Your full name" required>
+    
+    <!-- PREMIUM BOOKING FORM -->
+    <div class="col booking-card">
 
-        <label style="font-size:12px; font-weight:600;">WhatsApp Number</label>
-        <input class="input" type="tel" placeholder="+27 ..." required>
+      <small class="booking-label">LET'S GET STARTED</small>
 
-        <label style="font-size:12px; font-weight:600;">Service Needed</label>
-        <select class="input">
+      <h2>Book Your <span>Laundry</span></h2>
+
+      <p class="booking-intro">
+        Complete the details below to request
+        your laundry service.
+      </p>
+
+      <form id="bookingForm">
+
+        <label for="fullName">Full Name</label>
+        <input class="input" id="fullName"
+          type="text" placeholder="Your full name" required>
+
+        <label for="phone">WhatsApp Number</label>
+        <input class="input" id="phone"
+          type="tel" placeholder="+27 ..." required>
+
+        <label for="service">Select Your Service</label>
+        <select class="input" id="service" required>
+          <option value="">Choose your service</option>
           <option>Everyday Laundry - From R60/kg</option>
           <option>Ironing Service - From R50</option>
           <option>Bedding & Linen - From R80</option>
@@ -298,15 +312,31 @@
           <option>Other / Custom Quote</option>
         </select>
 
-        <label style="font-size:12px; font-weight:600;">Your Message / Query</label>
-        <textarea class="input" placeholder="Tell us about your laundry needs, pickup address, preferred date..."></textarea>
+        <label for="address">Collection Address</label>
+        <input class="input" id="address"
+          type="text" placeholder="Street address and suburb"
+          required>
 
-        <button class="btn" type="submit" style="width:100%;">Send Message</button>
-        <p style="font-size:10px; color:#888; margin-top:8px; text-align:center;">
-          We will reply within 1 hour during business hours.
+        <label for="collectionDate">Preferred Collection Date</label>
+        <input class="input" id="collectionDate"
+          type="date" required>
+
+        <label for="message">Additional Instructions</label>
+        <textarea class="input" id="message"
+          placeholder="Tell us about your laundry requirements..."></textarea>
+
+        <button class="btn booking-submit"
+          type="submit" disabled>
+          Request Booking →
+        </button>
+
+        <p class="booking-note">
+          Online booking will be available soon.
         </p>
+
       </form>
     </div>
+
 
     <!-- RIGHT - CONTACT INFO + WHATSAPP -->
     <div class="col" style="background:transparent; box-shadow:none; padding:0;">
