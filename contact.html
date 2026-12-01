@@ -619,36 +619,101 @@
     </div>
 
   </div>
-    <!-- CUSTOMER COMMENTS / REVIEWS - BEFORE FOOTER -->
-  <section style="background:#fff; padding:40px 4%;">
-    <center>
-      <small style="letter-spacing:3px; font-weight:700; color:var(--pink);">FEEDBACK</small>
-      <h2 style="font-size:28px; font-weight:800;">What Our Customers Say</h2>
-      <p style="font-size:13px; color:#666;">Real reviews from our happy clients in Cape Town.</p>
-    </center>
+    
+  <!-- PREMIUM CUSTOMER FEEDBACK -->
+  <section class="feedback-section">
 
-    <!-- Add Your Review Form -->
-    <div style="background:var(--navy); color:#fff; border-radius:16px; padding:22px; margin-top:30px; max-width:700px; margin-left:auto; margin-right:auto;">
-      <h3 style="text-align:center; margin-bottom:14px;">Leave Your Comment / Review</h3>
-      <form onsubmit="event.preventDefault(); alert('Thank you for your review! It will appear after approval.');">
-        <div style="display:flex; gap:12px; flex-wrap:wrap;">
-          <input class="input" style="flex:1; min-width:200px;" type="text" placeholder="Your Name" required>
-          <select class="input" style="flex:1; min-width:120px;">
-            <option>⭐⭐⭐⭐⭐ - Excellent</option>
-            <option>⭐⭐⭐⭐ - Very Good</option>
-            <option>⭐⭐⭐ - Good</option>
-            <option>⭐⭐ - Fair</option>
-            <option>⭐ - Poor</option>
-          </select>
-        </div>
-        <textarea class="input" placeholder="Write your experience with Onke's Laundry Service..." required></textarea>
-        <button class="btn" type="submit" style="width:100%;">Post Your Comment</button>
-        <p style="font-size:10px; color:#8aa0c2; text-align:center; margin-top:8px;">
-          Your comment helps others trust our service. Thank you!
-        </p>
-      </form>
+    <div class="feedback-heading">
+      <small>YOUR EXPERIENCE MATTERS</small>
+
+      <h2>Your Voice. <span>Our Commitment.</span></h2>
+
+      <p>
+        Every experience helps us improve.
+        Share your feedback and help us deliver
+        exceptional laundry care.
+      </p>
     </div>
+
+    <div class="feedback-card">
+
+      <div class="feedback-stars">★★★★★</div>
+
+      <h3>Share Your Experience</h3>
+
+      <p>We would love to hear from you.</p>
+
+      <form id="reviewForm">
+
+        <label for="reviewName">Your Name</label>
+
+        <input class="input" id="reviewName"
+          type="text" placeholder="Your name" required>
+
+        <label for="reviewRating">Your Rating</label>
+
+        <select class="input" id="reviewRating" required>
+          <option value="">Select your rating</option>
+          <option>★★★★★ - Excellent</option>
+          <option>★★★★ - Very Good</option>
+          <option>★★★ - Good</option>
+          <option>★★ - Fair</option>
+          <option>★ - Poor</option>
+        </select>
+
+        <label for="reviewMessage">Your Experience</label>
+
+        <textarea class="input" id="reviewMessage"
+          placeholder="Tell us about your experience..."
+          required></textarea>
+
+        <button class="btn" type="submit">
+          Send Feedback via WhatsApp →
+        </button>
+
+        <p class="feedback-note">
+          Your feedback will be sent privately to our
+          team. Press Send in WhatsApp to submit it.
+        </p>
+
+      </form>
+
+    </div>
+
   </section>
+
+  <script>
+    document.getElementById('reviewForm')
+      .addEventListener('submit', function(event) {
+
+        event.preventDefault();
+
+        const name =
+          document.getElementById('reviewName').value.trim();
+
+        const rating =
+          document.getElementById('reviewRating').value;
+
+        const review =
+          document.getElementById('reviewMessage').value.trim();
+
+        const feedback = [
+          "Hello Onke's Laundry Service!",
+          "",
+          "CUSTOMER FEEDBACK",
+          "",
+          "Name: " + name,
+          "Rating: " + rating,
+          "Experience: " + review,
+          "",
+          "Thank you!"
+        ].join("\n");
+
+        window.location.href =
+          "https://wa.me/27827775576?text=" +
+          encodeURIComponent(feedback);
+      });
+  </script>
 
   <!-- FOOTER WITH GODZYA SIGNATURE -->
   <footer>
