@@ -668,7 +668,13 @@
 
         <label for="phone">WhatsApp Number</label>
         <input class="input" id="phone"
-          type="tel" placeholder="+27 ..." required>
+  type="tel"
+  inputmode="tel"
+  autocomplete="tel"
+  placeholder="+27 or 082..."
+  pattern="\+?[0-9][0-9\s]{7,18}[0-9]"
+  title="Enter a valid phone number using digits, spaces and an optional +."
+  required>
 
         <label for="service">Select Your Service</label>
         <select class="input" id="service" required>
