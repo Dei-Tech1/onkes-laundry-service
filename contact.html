@@ -531,5 +531,61 @@
     </div>
   </footer>
 
+  <script>
+    document.getElementById('bookingForm')
+      .addEventListener('submit', function(event) {
+
+        event.preventDefault();
+
+        const fullName =
+          document.getElementById('fullName').value.trim();
+
+        const phone =
+          document.getElementById('phone').value.trim();
+
+        const service =
+          document.getElementById('service').value;
+
+        const address =
+          document.getElementById('address').value.trim();
+
+        const date =
+          document.getElementById('collectionDate').value;
+
+        const instructions =
+          document.getElementById('message').value.trim();
+
+        const message = [
+          "Hello Onke's Laundry Service!",
+          "",
+          "NEW BOOKING REQUEST",
+          "",
+          "Full Name: " + fullName,
+          "WhatsApp: " + phone,
+          "Service: " + service,
+          "Collection Address: " + address,
+          "Preferred Date: " + date,
+          "Instructions: " + (instructions || "None"),
+          "",
+          "Please confirm my booking.",
+          "Thank you!"
+        ].join("\n");
+
+        const whatsappURL =
+          "https://wa.me/27827775576?text=" +
+          encodeURIComponent(message);
+
+        window.location.href = whatsappURL;
+      });
+
+    const today = new Date();
+    const localDate =
+      today.getFullYear() + "-" +
+      String(today.getMonth() + 1).padStart(2, "0") + "-" +
+      String(today.getDate()).padStart(2, "0");
+
+    document.getElementById('collectionDate').min = localDate;
+          </script>
+  
 </body>
 </html>
